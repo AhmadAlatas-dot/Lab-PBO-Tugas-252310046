@@ -1,4 +1,4 @@
-package com.ibik.pbo.Pembelajaran.PBO_252310046_MAVEN;
+package com.ibik.pbo.Pembelajaran;
 
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
